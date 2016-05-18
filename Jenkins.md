@@ -32,12 +32,12 @@ InsightEdge projects require next tools:
 
 And next environment variables:
 
-Name         | Description                                 | Example
------------- | ------------------------------------------- | -----------------------------
-SCALA_HOME   | Scala 2.10.6 install folder                 | /home/user/scala/scala-2.10.6
-XAP_HOME_DIR | Path to unpacked XAP 10.2.0-ga with license | /home/user/xap/gigaspaces-xap-premium-10.2.0-ga
-XAP_DIST     | Full path to XAP 10.2.0-ga `.zip`           | /home/user/xap/gigaspaces-xap-premium-10.2.0-ga.zip
-SPARK_DIST   | Full path to Spark 1.6.0 `.tgz`             | /home/user/spark/spark-1.6.0-bin-hadoop2.6.tgz
+Name         | Description                              | Example
+------------ | ---------------------------------------- | -----------------------------
+SCALA_HOME   | Scala 2.10.6 install folder              | /opt/scala/scala-2.10.6
+XAP_HOME_DIR | Path to unzipped XAP 10.2.0 with license | /opt/xap/gigaspaces-xap-premium-10.2.0-ga
+XAP_DIST     | Full path to XAP 10.2.0-ga `.zip`        | /opt/xap/gigaspaces-xap-premium-10.2.0-ga.zip
+SPARK_DIST   | Full path to Spark 1.6.0 `.tgz`          | /opt/spark/spark-1.6.0-bin-hadoop2.6.tgz
 
 ## Create credentials
 
