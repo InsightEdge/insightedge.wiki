@@ -31,6 +31,7 @@ InsightEdge projects require next tools:
 - SBT 0.13.11: `install manually`, we will add it as a tool below
 
 And next environment variables:
+
 Name         | Description                                 | Example
 ------------ | ------------------------------------------- | -----------------------------
 SCALA_HOME   | Scala 2.10.6 install folder                 | /home/user/scala/scala-2.10.6
