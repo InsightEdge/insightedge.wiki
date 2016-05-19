@@ -12,6 +12,7 @@ sudo wget -O /etc/yum.repos.d/jenkins.repo http://pkg.jenkins-ci.org/redhat-stab
 sudo rpm --import https://jenkins-ci.org/redhat/jenkins-ci.org.key
 sudo yum install jenkins-1.642.4-1.1
 ```
+> Important! Do not install Jenkins into path that contains spaces
 
 Operating Jenkins service:
 ```bash
@@ -43,12 +44,33 @@ SPARK_DIST   | Full path to Spark 1.6.0 `.tgz`                  <br/>`/home/user
 
 Generate [GitHub access token](https://help.github.com/articles/creating-an-access-token-for-command-line-use/) with all permissions under `repo`.
 
-At Jenkins `Credentials > Global > Add Credentials > Advanced` create `insightedge-dev` (use strictly this ID).
+At Jenkins `Credentials > Global > Add Credentials > Advanced` create `insightedge-dev` (use strictly this ID), enter token as a password.
 
 ## Install pipeline and utility plugins
 
-> TODO
+Install next plugins via `Manage Jenkins > Manage Plugins > Available (tab) > Filter "{plugin name}" > Install`:
+- Git Plugin [wiki](https://wiki.jenkins-ci.org/display/JENKINS/Git+Plugin)
+- Pipeline [wiki](https://wiki.jenkins-ci.org/display/JENKINS/Pipeline+Plugin)
+- Credentials Binding Plugin [wiki](https://wiki.jenkins-ci.org/display/JENKINS/Credentials+Plugin)
+- GitHub Organization Folder Plugin [wiki](https://wiki.jenkins-ci.org/display/JENKINS/GitHub+Organization+Folder+Plugin)
+- Custom Tools Plugin [wiki](https://wiki.jenkins-ci.org/display/JENKINS/Custom+Tools+Plugin)
+
+## A bit more environment
+
+With `Custom Tools Plugin` you can hook SBT as a custom build tool.
+
+At `Manage Jenkins > Configure System > Custom Tool` add `sbt-0.13.11`, specify `Installation directory` without `/bin`, e.g., `/home/user/sbt-0.13.11`.
 
 ## Create a project for InsightEdge
 
-> TODO
+Now everything should be ready to build all InsightEdge projects with one configuration.
+
+At Jenkins `New Item > GitHub Organization`:
+- put `insightedge` at `Item name`, click `OK`
+- in `Project Sources` choose credentials, make sure `Owner` is `insightedge`
+- in `Advanced` put `refs/pull/*` into `Exclude branches`
+- in `Build triggers` enable `Build periodically` with `H/5 * * * *` cron
+
+> Important! Do not use spaces in project name
+
+When you build the project now, it should find a bunch of InsightEdge repositories (maybe with additional branches) and start building them. Optionally, you can simplify the view: at `insightedge > Edit View` tick the `Recurse in subfolders`.
