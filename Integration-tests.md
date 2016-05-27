@@ -13,3 +13,8 @@ To run integration tests you have to build zip distribution first. Then run inte
 ```bash
 mvn -pl insightedge-integration-tests -P run-integration-tests clean verify
 ```
+
+# Zeppelin Rest API
+
+* [Notebook rest API](https://zeppelin.incubator.apache.org/docs/0.5.6-incubating/rest-api/rest-notebook.html)
+* [Interpreter rest API](https://zeppelin.incubator.apache.org/docs/0.5.6-incubating/rest-api/rest-interpreter.html)
