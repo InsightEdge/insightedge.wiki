@@ -14,6 +14,11 @@ To run integration tests you have to build zip distribution first. Then run inte
 mvn -pl insightedge-integration-tests -P run-integration-tests clean verify
 ```
 
+To only build an image and skip tests:
+
+```bash
+mvn -pl insightedge-integration-tests -P run-integration-tests -DskipTests clean verify
+```
 # Zeppelin Rest API
 
 * [Notebook rest API](https://zeppelin.incubator.apache.org/docs/0.5.6-incubating/rest-api/rest-notebook.html)
