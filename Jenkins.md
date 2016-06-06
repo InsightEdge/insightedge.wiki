@@ -40,12 +40,6 @@ XAP_HOME_DIR | Path to unzipped XAP 10.2.0 with premium license <br/>`/home/user
 XAP_DIST     | Full path to XAP 10.2.0-ga `.zip`                <br/>`/home/user/xap/gigaspaces-xap-premium-10.2.0-ga.zip`
 SPARK_DIST   | Full path to Spark 1.6.0 `.tgz`                  <br/>`/home/user/spark/spark-1.6.0-bin-hadoop2.6.tgz`
 
-## Create credentials
-
-Generate [GitHub access token](https://help.github.com/articles/creating-an-access-token-for-command-line-use/) with all permissions under `repo`.
-
-At Jenkins `Credentials > Global > Add Credentials > Advanced` create `insightedge-dev` (use strictly this ID), enter token as a password.
-
 ## Install pipeline and utility plugins
 
 Install next plugins via `Manage Jenkins > Manage Plugins > Available (tab) > Filter "{plugin name}" > Install`:
@@ -54,6 +48,12 @@ Install next plugins via `Manage Jenkins > Manage Plugins > Available (tab) > Fi
 - Credentials Binding Plugin [wiki](https://wiki.jenkins-ci.org/display/JENKINS/Credentials+Plugin)
 - GitHub Organization Folder Plugin [wiki](https://wiki.jenkins-ci.org/display/JENKINS/GitHub+Organization+Folder+Plugin)
 - Custom Tools Plugin [wiki](https://wiki.jenkins-ci.org/display/JENKINS/Custom+Tools+Plugin)
+
+## Create credentials
+
+Generate [GitHub access token](https://help.github.com/articles/creating-an-access-token-for-command-line-use/) with all permissions under `repo`.
+
+At Jenkins `Credentials > Global > Add Credentials > Advanced` create `insightedge-dev` (use strictly this ID), enter token as a password.
 
 ## A bit more environment
 
