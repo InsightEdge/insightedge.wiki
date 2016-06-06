@@ -20,7 +20,7 @@ To only build an image and skip tests:
 mvn -pl insightedge-integration-tests -P run-integration-tests -DskipTests clean verify
 ```
 
-To run a single test:
+To run a single test, eg `com.gigaspaces.spark.cluster.ClusterInstallationSpec`:
 
 ```bash
 mvn -pl insightedge-integration-tests -P run-integration-tests -DwildcardSuites=com.gigaspaces.spark.cluster.ClusterInstallationSpec clean verify 
