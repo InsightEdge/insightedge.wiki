@@ -19,6 +19,12 @@ To only build an image and skip tests:
 ```bash
 mvn -pl insightedge-integration-tests -P run-integration-tests -DskipTests clean verify
 ```
+
+To run a single test:
+
+```bash
+mvn -pl insightedge-integration-tests -P run-integration-tests -DwildcardSuites=com.gigaspaces.spark.cluster.ClusterInstallationSpec clean verify 
+```
 # Zeppelin Rest API
 
 * [Notebook rest API](https://zeppelin.incubator.apache.org/docs/0.5.6-incubating/rest-api/rest-notebook.html)
