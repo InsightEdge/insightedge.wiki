@@ -26,6 +26,7 @@ sudo service jenkins stop
 ## Set up environment
 
 InsightEdge projects require next tools:
+- Git: `install manually, append to PATH`
 - JDK 1.8: `Manage Jenkins > Configure System > JDK`
 - Maven 3.3.9: `Manage Jenkins > Configure System > Maven`, use `maven-3.3.9` as a name
 - Scala 2.10.6: `install manually`, we will add environment variable for it below
