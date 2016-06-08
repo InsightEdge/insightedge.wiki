@@ -27,8 +27,8 @@ sudo service jenkins stop
 
 InsightEdge projects require next tools:
 - Git: `install manually, append to PATH`
-- JDK 1.8: `Manage Jenkins > Configure System > JDK`
-- Maven 3.3.9: `Manage Jenkins > Configure System > Maven`, use `maven-3.3.9` as a name
+- JDK 1.8: <kbd>Manage Jenkins</kbd> > <kbd>Configure System</kbd> > <kbd>JDK</kbd>
+- Maven 3.3.9: <kbd>Manage Jenkins</kbd> > <kbd>Configure System</kbd> > <kbd>Maven</kbd>, use `maven-3.3.9` as a name
 - Scala 2.10.6: `install manually`, we will add environment variable for it below
 - SBT 0.13.11: `install manually`, we will add it as a tool below
 
@@ -43,7 +43,7 @@ SPARK_DIST   | Full path to Spark 1.6.0 `.tgz`                  <br/>`/home/user
 
 ## Install pipeline and utility plugins
 
-Install next plugins via `Manage Jenkins > Manage Plugins > Available (tab) > Filter "{plugin name}" > Install`:
+Install next plugins via <kbd>Manage Jenkins</kbd> > <kbd>Manage Plugins</kbd> > <kbd>Available (tab)</kbd> > <kbd>Filter "{plugin name}"</kbd> > <kbd>Install</kbd>:
 - Git Plugin [wiki](https://wiki.jenkins-ci.org/display/JENKINS/Git+Plugin)
 - Pipeline [wiki](https://wiki.jenkins-ci.org/display/JENKINS/Pipeline+Plugin)
 - Credentials Binding Plugin [wiki](https://wiki.jenkins-ci.org/display/JENKINS/Credentials+Plugin)
@@ -54,19 +54,19 @@ Install next plugins via `Manage Jenkins > Manage Plugins > Available (tab) > Fi
 
 Generate [GitHub access token](https://help.github.com/articles/creating-an-access-token-for-command-line-use/) with all permissions under `repo`.
 
-At Jenkins `Credentials > Global > Add Credentials > Advanced` create `insightedge-dev` (use strictly this ID), enter token as a password.
+At Jenkins <kbd>Credentials</kbd> > <kbd>Global</kbd> > <kbd>Add Credentials</kbd> > <kbd>Advanced</kbd> create `insightedge-dev` (use strictly this ID), enter token as a password.
 
 ## A bit more environment
 
 With `Custom Tools Plugin` you can hook SBT as a custom build tool.
 
-At `Manage Jenkins > Configure System > Custom Tool` add `sbt-0.13.11`, specify `Installation directory` without `/bin`, e.g., `/home/user/sbt-0.13.11`.
+At <kbd>Manage Jenkins</kbd> > <kbd>Configure System</kbd> > <kbd>Custom Tool</kbd> add `sbt-0.13.11`, specify `Installation directory` without `/bin`, e.g., `/home/user/sbt-0.13.11`.
 
 ## Create a project for InsightEdge
 
 Now everything should be ready to build all InsightEdge projects with one configuration.
 
-At Jenkins `New Item > GitHub Organization`:
+At Jenkins <kbd>New Item</kbd> > <kbd>GitHub Organization</kbd>:
 - put `insightedge` at `Item name`, click `OK`
 - in `Project Sources` choose credentials, make sure `Owner` is `insightedge`
 - in `Advanced` put `refs/pull/*` into `Exclude branches`
