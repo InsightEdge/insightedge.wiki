@@ -74,4 +74,4 @@ At Jenkins <kbd>New Item</kbd> > <kbd>GitHub Organization</kbd>:
 
 > Important! Do not use spaces in project name
 
-When you build the project now, it should find a bunch of InsightEdge repositories (maybe with additional branches) and start building them. Optionally, you can simplify the view: at `insightedge > Edit View` tick the `Recurse in subfolders`.
+When you build the project now, it should find a bunch of InsightEdge repositories (maybe with additional branches) and start building them. Optionally, you can simplify the view: at <kbd>insightedge</kbd> > <kbd>Edit View</kbd> tick the `Recurse in subfolders`.
