@@ -85,6 +85,11 @@ docker info
 sudo usermod -a -G docker jenkins
 sudo service jenkins stop
 sudo service jenkins start
+
+# create /download directory for temp project artifacts
+sudo mkdir /download
+sudo chmod 777 /download
+sudo chmod a+rwx /download
 ```
 
 ## Create a project for InsightEdge
