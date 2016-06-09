@@ -69,14 +69,22 @@ You can find details on Docker installation here: [Integration tests](https://gi
 Here is a trace of commands to set up and run Docker on AWS Linux instance:
 ```bash
 sudo yum install -y docker
+
+# allow user to call docker commands without sudo, relogin to update permissions
 sudo usermod -a -G docker ec2-user
-sudo usermod -a -G docker jenkins
-sudo vi /etc/sysconfig/docker
-# append "-H tcp://127.0.0.1:2375 -H unix:///var/run/docker.sock" to OPTIONS
-sudo service docker start
 exit
-# login again
+
+# append "-H tcp://127.0.0.1:2375 -H unix:///var/run/docker.sock" to OPTIONS, used by maven plugin
+sudo vi /etc/sysconfig/docker
+
+# start and test docker
+sudo service docker start
 docker info
+
+# allow jenkins to use docker
+sudo usermod -a -G docker jenkins
+sudo service jenkins stop
+sudo service jenkins start
 ```
 
 ## Create a project for InsightEdge
