@@ -70,6 +70,7 @@ Here is a trace of commands to set up and run Docker on AWS Linux instance:
 ```bash
 sudo yum install -y docker
 sudo usermod -a -G docker ec2-user
+sudo usermod -a -G docker jenkins
 sudo vi /etc/sysconfig/docker
 # append "-H tcp://127.0.0.1:2375 -H unix:///var/run/docker.sock" to OPTIONS
 sudo service docker start
