@@ -62,6 +62,22 @@ With `Custom Tools Plugin` you can hook SBT as a custom build tool.
 
 At <kbd>Manage Jenkins</kbd> > <kbd>Configure System</kbd> > <kbd>Custom Tool</kbd> add `sbt-0.13.11`, specify `Installation directory` without `/bin`, e.g., `/home/user/sbt-0.13.11`.
 
+## Install and run Docker
+
+You can find details on Docker installation here: [Integration tests](https://github.com/InsightEdge/insightedge/wiki/Integration-tests).
+
+Here is a trace of commands to set up and run Docker on AWS Linux instance:
+```bash
+sudo yum install -y docker
+sudo usermod -a -G docker ec2-user
+sudo vi /etc/sysconfig/docker
+# append "-H tcp://127.0.0.1:2375 -H unix:///var/run/docker.sock" to OPTIONS
+sudo service docker start
+exit
+# login again
+docker info
+```
+
 ## Create a project for InsightEdge
 
 Now everything should be ready to build all InsightEdge projects with one configuration.
