@@ -25,7 +25,47 @@ To run a single test, eg `com.gigaspaces.spark.cluster.ClusterInstallationSpec`:
 ```bash
 mvn -pl insightedge-integration-tests -P run-integration-tests -DwildcardSuites=com.gigaspaces.spark.cluster.ClusterInstallationSpec clean verify 
 ```
+
+> Maven profile names will be updated once we separate community edition from premium. Await notification for that.
+
 # Zeppelin Rest API
 
 * [Notebook rest API](https://zeppelin.incubator.apache.org/docs/0.5.6-incubating/rest-api/rest-notebook.html)
 * [Interpreter rest API](https://zeppelin.incubator.apache.org/docs/0.5.6-incubating/rest-api/rest-interpreter.html)
+
+# Implemented integration tests
+
+Zeppelin tutorial [{scala spec}](https://github.com/InsightEdge/insightedge/blob/master/insightedge-integration-tests/src/test/scala/com/gigaspaces/spark/zeppelin/ZeppelinTutorialSpec.scala) [{docker}](https://github.com/InsightEdge/insightedge/tree/master/insightedge-integration-tests/src/test/resources/docker/demo-mode)
+- starts demo container
+- checks that Zeppelin contains `INSIGHTEDGE-BASIC` notebook
+- checks that all paragraphs run successfully in the notebook
+- stops container
+
+Examples submit [{scala spec}](https://github.com/InsightEdge/insightedge/blob/master/insightedge-integration-tests/src/test/scala/com/gigaspaces/spark/examples/ExamplesSubmitSpec.scala) [{docker}](https://github.com/InsightEdge/insightedge/tree/master/insightedge-integration-tests/src/test/resources/docker/demo-mode)
+- starts demo container
+- checks that insightedge examples run successfully
+- checks that one example fails if you specify wrong space name
+- stops container
+
+Cluster installation [{scala spec}](https://github.com/InsightEdge/insightedge/blob/master/insightedge-integration-tests/src/test/scala/com/gigaspaces/spark/cluster/ClusterInstallationSpec.scala) [{docker}](https://github.com/InsightEdge/insightedge/tree/master/insightedge-integration-tests/src/test/resources/docker/cluster-install)
+- starts a cluster of master, two slaves and a client
+- installs insightedge from client on master and two slaves
+- deploys the space from client
+- checks that one example can be successfully submitted from client
+- stops the cluster
+
+# Integration tests to be implemented
+
+InsightEdge configuration [{source}](https://github.com/InsightEdge/insightedge/blob/master/insightedge-packager/src/main/resources/insightedge.sh)
+- should cover all options of `insightedge.sh`, e.g. specifying custom lookup groups or a space name
+- should cover failures when user specifies incorrect options for `insightedge.sh`
+
+Submitting custom libs [{source}](http://spark.apache.org/docs/latest/submitting-applications.html#advanced-dependency-management)
+- should check if submitting custom application with several `--jars` specified works using `insightedge-submit`
+
+Failover tolerance
+- starts a cluster with backups
+- runs a long job and drops one of the cluster nodes (full container)
+- should verify that cluster recovers from failure by switching backup to primary and the job succeeds
+
+> More ideas coming soon...
