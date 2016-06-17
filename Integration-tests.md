@@ -68,4 +68,9 @@ Failover tolerance
 - runs a long job and drops one of the cluster nodes (full container)
 - should verify that cluster recovers from failure by switching backup to primary and the job succeeds
 
+Test that insightedge-maven.sh installs artifacts
+- install maven 
+- run insightedge-maven.sh
+- check if artifacts exist in local repo `mvn dependency:get -Dartifact=g:a:v -o -DrepoUrl=file://path/to/your/repo`
+
 > More ideas coming soon...
