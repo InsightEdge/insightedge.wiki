@@ -73,4 +73,11 @@ Test that insightedge-maven.sh installs artifacts
 - run insightedge-maven.sh
 - check if artifacts exist in local repo `mvn dependency:get -Dartifact=g:a:v -o -DrepoUrl=file://path/to/your/repo`
 
+Test detailed scripts without `insightedge.sh`
+- execute next scripts from `/sbin` and check the execution, cover failures with wrong inputs:
+- `start/stop-datagrid-master/slave.sh`
+- `start/stop-zeppelin.sh`
+- `deploy/undeploy-datagrid.sh`
+- execute these scripts from `$HOME`, from `/sbin` and from random folder with `export INSIGHTEDGE_HOME=...`
+
 > More ideas coming soon...
