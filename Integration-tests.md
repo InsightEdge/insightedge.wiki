@@ -74,10 +74,11 @@ Test that insightedge-maven.sh installs artifacts
 - check if artifacts exist in local repo `mvn dependency:get -Dartifact=g:a:v -o -DrepoUrl=file://path/to/your/repo`
 
 Test detailed scripts without `insightedge.sh`
-- execute next scripts from `/sbin` and check the execution, cover failures with wrong inputs:
-- `start/stop-datagrid-master/slave.sh`
-- `start/stop-zeppelin.sh`
-- `deploy/undeploy-datagrid.sh`
+- execute next scripts from `/sbin` and verify the behavior, cover failures with wrong inputs:
+ - `start/stop-datagrid-master/slave.sh` - can be verified with `gs.sh`
+ - `deploy/undeploy-datagrid.sh` - can be verified via connecting to space in code
+ - `start/stop-zeppelin.sh` - can be verified with Zeppelin REST-API
+- execute scripts one after another verifying that cluster is running in the middle and is fully stopped in the end
 - execute these scripts from `$HOME`, from `/sbin` and from random folder with `export INSIGHTEDGE_HOME=...`
 
 > More ideas coming soon...
