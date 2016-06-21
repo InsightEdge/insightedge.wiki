@@ -41,6 +41,8 @@ XAP_HOME_DIR | Path to unzipped XAP 10.2.0 with premium license <br/>`/home/user
 XAP_DIST     | Full path to XAP 10.2.0-ga `.zip`                <br/>`/home/user/xap/gigaspaces-xap-premium-10.2.0-ga.zip`
 SPARK_DIST   | Full path to Spark 1.6.0 `.tgz`                  <br/>`/home/user/spark/spark-1.6.0-bin-hadoop2.6.tgz`
 
+> Future XAP versions must be added with next name patterns: `XAP{version}_{edition}_DIST` and `XAP{version}_{edition}_HOME`. For example, `XAP12_COMMUNITY_DIST` and `XAP12_PREMIUM_HOME`.
+
 ## Install pipeline and utility plugins
 
 Install next plugins via <kbd>Manage Jenkins</kbd> > <kbd>Manage Plugins</kbd> > <kbd>Available (tab)</kbd> > <kbd>Filter "{plugin name}"</kbd> > <kbd>Install</kbd>:
