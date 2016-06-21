@@ -42,7 +42,8 @@ XAP_DIST     | Full path to XAP 10.2.0-ga `.zip`                <br/>`/home/user
 SPARK_DIST   | Full path to Spark 1.6.0 `.tgz`                  <br/>`/home/user/spark/spark-1.6.0-bin-hadoop2.6.tgz`
 
 > Future XAP versions have next names: `XAP{version}_{edition}_DIST` and `XAP{version}_{edition}_HOME`
-> For example, `XAP12_COMMUNITY_DIST` and `XAP12_PREMIUM_HOME`.
+
+> For example, `XAP12_COMMUNITY_DIST` and `XAP12_PREMIUM_HOME`
 
 ## Install pipeline and utility plugins
 
