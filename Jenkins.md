@@ -37,13 +37,12 @@ And next environment variables:
 Name         | Description / Example
 ------------ | -------------------------------------------------------------------------------------
 SCALA_HOME   | Scala 2.10.6 install folder                      <br/>`/home/user/scala/scala-2.10.6`
-XAP_HOME_DIR | Path to unzipped XAP 10.2.0 with premium license <br/>`/home/user/xap/gigaspaces-xap-premium-10.2.0-ga`
 XAP_DIST     | Full path to XAP 10.2.0-ga `.zip`                <br/>`/home/user/xap/gigaspaces-xap-premium-10.2.0-ga.zip`
 SPARK_DIST   | Full path to Spark 1.6.0 `.tgz`                  <br/>`/home/user/spark/spark-1.6.0-bin-hadoop2.6.tgz`
 
-> Future XAP versions have next names: `XAP{version}_{edition}_DIST` and `XAP{version}_{edition}_HOME`
+> Future XAP versions have next name: `XAP{version}_{edition}_DIST`
 
-> For example, `XAP12_COMMUNITY_DIST` and `XAP12_PREMIUM_HOME`
+> For example, `XAP12_COMMUNITY_DIST` and `XAP12_PREMIUM_DIST`
 
 ## Install pipeline and utility plugins
 
