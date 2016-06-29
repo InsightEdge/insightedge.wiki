@@ -116,4 +116,8 @@ When you build the project now, it should find a bunch of InsightEdge repositori
 sudo su -s /bin/bash jenkins
 # insightedge workspace
 cd /var/lib/jenkins/workspace/insightedge/insightedge
+# delete all docker containers
+docker rm $(docker ps -a -q)
+# delete all docker images
+docker rmi $(docker images -q)
 ```
