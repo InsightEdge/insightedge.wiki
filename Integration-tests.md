@@ -24,7 +24,7 @@ mvn -pl insightedge-integration-tests -P run-integration-tests-premium   -DskipT
 To run a single test, eg `com.gigaspaces.spark.cluster.ClusterInstallationSpec`:
 
 ```bash
-mvn -P run-integration-tests-premium -pl insightedge-integration-tests -DwildcardSuites=com.gigaspaces.spark.cluster.ClusterInstallationSpec clean verify 
+mvn -pl insightedge-integration-tests -P run-integration-tests-premium -DwildcardSuites=com.gigaspaces.spark.cluster.ClusterInstallationSpec clean verify 
 ```
 
 > Maven profile names will be updated once we separate community edition from premium. Await notification for that.
