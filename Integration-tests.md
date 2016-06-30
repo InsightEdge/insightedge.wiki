@@ -27,8 +27,6 @@ To run a single test, eg `com.gigaspaces.spark.cluster.ClusterInstallationSpec`:
 mvn -pl insightedge-integration-tests -P run-integration-tests-premium -DwildcardSuites=com.gigaspaces.spark.cluster.ClusterInstallationSpec clean verify 
 ```
 
-> Maven profile names will be updated once we separate community edition from premium. Await notification for that.
-
 # Zeppelin Rest API
 
 * [Notebook rest API](https://zeppelin.incubator.apache.org/docs/0.5.6-incubating/rest-api/rest-notebook.html)
