@@ -17,8 +17,8 @@ mvn -pl insightedge-integration-tests -P run-integration-tests clean verify
 To only build an image and skip tests, premium or community:
 
 ```bash
-mvn clean verify -P run-integration-tests-community -pl insightedge-integration-tests
-mvn clean verify -P run-integration-tests-premium   -pl insightedge-integration-tests
+mvn -pl insightedge-integration-tests -P run-integration-tests-community -DskipTests clean verify
+mvn -pl insightedge-integration-tests -P run-integration-tests-premium   -DskipTests clean verify
 ```
 
 To run a single test, eg `com.gigaspaces.spark.cluster.ClusterInstallationSpec`:
