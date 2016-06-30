@@ -14,16 +14,17 @@ To run integration tests you have to build zip distribution first. Then run inte
 mvn -pl insightedge-integration-tests -P run-integration-tests clean verify
 ```
 
-To only build an image and skip tests:
+To only build an image and skip tests, premium or community:
 
 ```bash
-mvn -pl insightedge-integration-tests -P run-integration-tests -DskipTests clean verify
+mvn clean verify -P run-integration-tests-community -pl insightedge-integration-tests
+mvn clean verify -P run-integration-tests-premium   -pl insightedge-integration-tests
 ```
 
 To run a single test, eg `com.gigaspaces.spark.cluster.ClusterInstallationSpec`:
 
 ```bash
-mvn -pl insightedge-integration-tests -P run-integration-tests -DwildcardSuites=com.gigaspaces.spark.cluster.ClusterInstallationSpec clean verify 
+mvn -P run-integration-tests-premium -pl insightedge-integration-tests -DwildcardSuites=com.gigaspaces.spark.cluster.ClusterInstallationSpec clean verify 
 ```
 
 > Maven profile names will be updated once we separate community edition from premium. Await notification for that.
