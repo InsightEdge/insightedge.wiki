@@ -34,10 +34,10 @@ mvn -pl insightedge-integration-tests -P run-integration-tests-premium -Dwildcar
 
 # Implemented integration tests
 
-Zeppelin tutorial [{scala spec}](https://github.com/InsightEdge/insightedge/blob/master/insightedge-integration-tests/src/test/scala/com/gigaspaces/spark/zeppelin/ZeppelinTutorialSpec.scala) [{docker}](https://github.com/InsightEdge/insightedge/tree/master/insightedge-integration-tests/src/test/resources/docker/demo-mode)
+Zeppelin tutorials [{scala spec}](https://github.com/InsightEdge/insightedge/blob/master/insightedge-integration-tests/src/test/scala/com/gigaspaces/spark/zeppelin/ZeppelinTutorialSpec.scala) [{docker}](https://github.com/InsightEdge/insightedge/tree/master/insightedge-integration-tests/src/test/resources/docker/demo-mode)
 - starts demo container
-- checks that Zeppelin contains `INSIGHTEDGE-BASIC` notebook
-- checks that all paragraphs run successfully in the notebook
+- checks that Zeppelin contains `INSIGHTEDGE-BASIC`, `INSIGHTEDGE-PYTHON` notebooks
+- checks that all paragraphs run successfully in the notebooks
 - stops container
 
 Examples submit [{scala spec}](https://github.com/InsightEdge/insightedge/blob/master/insightedge-integration-tests/src/test/scala/com/gigaspaces/spark/examples/ExamplesSubmitSpec.scala) [{docker}](https://github.com/InsightEdge/insightedge/tree/master/insightedge-integration-tests/src/test/resources/docker/demo-mode)
