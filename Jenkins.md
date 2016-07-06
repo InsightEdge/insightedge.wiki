@@ -120,4 +120,6 @@ cd /var/lib/jenkins/workspace/insightedge/insightedge
 docker rm $(docker ps -a -q)
 # delete all docker images
 docker rmi $(docker images -q)
+# delete all files/folder except 'master'
+ls | grep -v master | xargs rm -r
 ```
