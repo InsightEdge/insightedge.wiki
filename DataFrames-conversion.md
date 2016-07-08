@@ -23,7 +23,7 @@ java.lang.Integer              | IntegerType            | Int
 
 In Space                       | DataFrame Type         | DataFrame Content
 ------------------------------ | ---------------------- | -----------------
-Geospatial Shape               | ShapeUDT (`PointUDT`)  | Shape
+Geospatial Shape               | ShapeUDT (`PointUDT`)  | Shape (`Point`)
 Scala case class (Product)     | StructType             | Row
 Java class                     | StructType             | Row
 java.lang.Integer              | IntegerType            | Int
@@ -41,7 +41,7 @@ In Space                       | DataFrame Type         | DataFrame Content
 ------------------------------ | ---------------------- | -----------------
 Row                            | StructType             | Row
 java.lang.Integer              | IntegerType            | Int
-Geospatial Shape               | ShapeUDT (`PointUDT`)  | Shape
+Geospatial Shape               | ShapeUDT (`PointUDT`)  | Shape (`Point`)
 
 > Persisted documents do not have typed nested fields, just raw `Rows`
 
@@ -56,6 +56,6 @@ In Space                       | DataFrame Type         | DataFrame Content
 ------------------------------ | ---------------------- | -----------------
 Row                            | StructType             | Row
 java.lang.Integer              | IntegerType            | Int
-Geospatial Shape               | ShapeUDT (`PointUDT`)  | Shape
+Geospatial Shape               | ShapeUDT (`PointUDT`)  | Shape (`Point`)
 
 > Read the table above from right to left: DataFrame Shape is stored as Shape field in space
