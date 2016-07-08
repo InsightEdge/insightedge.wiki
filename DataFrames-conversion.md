@@ -8,7 +8,7 @@
 In Space                       | DataFrame Type         | DataFrame Content
 ------------------------------ | ---------------------- | -----------------
 @SQLUserDefinedType(udt=MyUdt) | MyUdt                  | User object
-Geospatial Shape               | ShapeUDT (`PointUDT`)  | Shape
+Geospatial Shape               | ShapeUDT (`PointUDT`)  | Shape (`Point`)
 Scala case class (Product)     | StructType             | Row
 Java class                     | StructType             | Row
 scala.Int                      | IntegerType            | Int
