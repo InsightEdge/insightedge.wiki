@@ -43,7 +43,7 @@ Row                            | StructType             | Row
 java.lang.Integer              | IntegerType            | Int
 Geospatial Shape               | ShapeUDT (`PointUDT`)  | Shape
 
-> Persisted documents do not have types nested fields, just raw `Rows`
+> Persisted documents do not have typed nested fields, just raw `Rows`
 
 ### Saving dataframes to grid
 
