@@ -14,7 +14,7 @@ Java class                     | StructType             | Row
 scala.Int                      | IntegerType            | Int
 java.lang.Integer              | IntegerType            | Int
 
-### Reading documents from grid (user saved them from third-party app)
+### Reading documents from grid (saved by third-party app)
 
 `GigaspacesDocumentRelation.buildScan(...)`
 - infers schema from descriptor
