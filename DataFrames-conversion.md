@@ -58,4 +58,4 @@ Row                            | StructType             | Row
 java.lang.Integer              | IntegerType            | Int
 Geospatial Shape               | ShapeUDT (`PointUDT`)  | Shape
 
-> Read the table above from right to left: DataFrame Shape will be store as Shape firled in space
+> Read the table above from right to left: DataFrame Shape is stored as Shape field in space
