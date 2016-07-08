@@ -55,7 +55,7 @@ Geospatial Shape               | ShapeUDT (`PointUDT`)  | Shape (`Point`)
 In Space                       | DataFrame Type         | DataFrame Content
 ------------------------------ | ---------------------- | -----------------
 Row                            | StructType             | Row
-java.lang.Integer              | IntegerType            | Int
+???                            | IntegerType            | Int
 Geospatial Shape               | ShapeUDT (`PointUDT`)  | Shape (`Point`)
 
 > Read the table above from right to left: DataFrame Shape is stored as Shape field in space
