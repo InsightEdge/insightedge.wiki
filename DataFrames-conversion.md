@@ -16,7 +16,7 @@ java.lang.Integer              | IntegerType            | Int
 
 ### Reading documents from grid (saved by third-party app)
 
-`GigaspacesDocumentRelation.buildScan(...)`
+`GigaspacesDocumentRelation.buildScan(...)`:
 - infers schema from descriptor
 - reads documents
 - parses the `RDD[SpaceDocument]` into `RDD[Row]`
@@ -32,7 +32,7 @@ java.lang.Integer              | IntegerType            | Int
 
 ### Reading previously persisted documents from grid
 
-`GigaspacesDocumentRelation.buildScan(...)`
+`GigaspacesDocumentRelation.buildScan(...)`:
 - reads schema stored in space in `DataFrameSchema`
 - reads documents
 - parses the `RDD[SpaceDocument]` into `RDD[Row]`.
