@@ -1,4 +1,4 @@
-## Reading classes from grid
+### Reading classes from grid
 
 `GigaspacesClassRelation.buildScan(...)`:
 - infers schema from class
@@ -14,7 +14,7 @@ Java class                     | StructType             | Row
 scala.Int                      | IntegerType            | Int
 java.lang.Integer              | IntegerType            | Int
 
-## Reading documents from grid (user saved them from third-party app)
+### Reading documents from grid (user saved them from third-party app)
 
 `GigaspacesDocumentRelation.buildScan(...)`
 - infers schema from descriptor
@@ -30,7 +30,7 @@ java.lang.Integer              | IntegerType            | Int
 
 > Third-party `SpaceDocument` can have nested java/scala fields
 
-## Reading previously persisted documents from grid
+### Reading previously persisted documents from grid
 
 `GigaspacesDocumentRelation.buildScan(...)`
 - reads schema stored in space in `DataFrameSchema`
@@ -45,7 +45,7 @@ Geospatial Shape               | ShapeUDT (`PointUDT`)  | Shape
 
 > Persisted documents do not have types nested fields, just raw `Rows`
 
-## Saving dataframes to grid
+### Saving dataframes to grid
 
 `GigaspacesDocumentRelation.insert(...)`:
 - converts `Rdd[Row]` into `Rdd[SpaceDocument]`
