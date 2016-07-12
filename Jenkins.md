@@ -124,7 +124,7 @@ docker rmi $(docker images -q)
 ls | grep -v master | xargs rm -r
 ```
 
-### Add more space to Device Mapper's Pool (as I understand we have 'loop-lvm configuration')
-https://docs.docker.com/engine/userguide/storagedriver/device-mapper-driver/#/increase-capacity-on-a-running-device
-TODO: Verify when next time we will run out of the space and add steps
+Add more space to Device Mapper's Pool: [link](https://docs.docker.com/engine/userguide/storagedriver/device-mapper-driver/#/increase-capacity-on-a-running-device) (we seem to have `loop-lvm` configuration)
+
+> TODO: Verify when we will run out of the space, and add steps
 
