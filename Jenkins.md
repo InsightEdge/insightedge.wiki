@@ -123,3 +123,8 @@ docker rmi $(docker images -q)
 # delete all files/folder except 'master'
 ls | grep -v master | xargs rm -r
 ```
+
+### Add more space to Device Mapper's Pool (as I understand we have 'loop-lvm configuration')
+https://docs.docker.com/engine/userguide/storagedriver/device-mapper-driver/#/increase-capacity-on-a-running-device
+TODO: Verify when next time we will run out of the space and add steps
+
