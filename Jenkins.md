@@ -119,7 +119,7 @@ cd /var/lib/jenkins/workspace/insightedge/insightedge
 # delete all docker containers
 docker rm $(docker ps -a -q)
 # delete all docker images
-docker rmi $(docker images -q)
+docker rmi $(docker images -a -q)
 # delete all files/folder except 'master'
 ls | grep -v master | xargs rm -r
 # free up space / for docker https://github.com/docker/docker/issues/18867
