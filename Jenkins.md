@@ -132,7 +132,9 @@ Add more space to Device Mapper's Pool: [link](https://docs.docker.com/engine/us
 
 ## Cron
 We free up the space every week with cron:
-```
+```bash
 sudo crontab -l
-#5 8 * * 7 /home/ec2-user/space_cleanup.sh
+```
+```
+5 8 * * 7 /home/ec2-user/space_cleanup.sh
 ```
