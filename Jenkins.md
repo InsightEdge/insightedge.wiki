@@ -122,6 +122,8 @@ docker rm $(docker ps -a -q)
 docker rmi $(docker images -q)
 # delete all files/folder except 'master'
 ls | grep -v master | xargs rm -r
+# free up space / for docker https://github.com/docker/docker/issues/18867
+docker ps -qa | xargs docker inspect --format='{{ .State.Pid }}' | xargs -IZ fstrim /proc/Z/root/
 ```
 
 Add more space to Device Mapper's Pool: [link](https://docs.docker.com/engine/userguide/storagedriver/device-mapper-driver/#/increase-capacity-on-a-running-device) (we seem to have `loop-lvm` configuration)
