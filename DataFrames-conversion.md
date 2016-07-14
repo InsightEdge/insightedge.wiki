@@ -54,7 +54,7 @@ Geospatial Shape               | ShapeUDT (`PointUDT`)  | Shape (`Point`)
 
 In Space                       | DataFrame Type         | DataFrame Content
 ------------------------------ | ---------------------- | -----------------
-Row                            | StructType             | DocumentProperties
+DocumentProperties             | StructType             | Row
 ???                            | IntegerType            | Int
 Geospatial Shape               | ShapeUDT (`PointUDT`)  | Shape (`Point`)
 
