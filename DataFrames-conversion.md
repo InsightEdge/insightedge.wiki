@@ -39,7 +39,7 @@ java.lang.Integer              | IntegerType            | Int
 
 In Space                       | DataFrame Type         | DataFrame Content
 ------------------------------ | ---------------------- | -----------------
-Row                            | StructType             | Row
+DocumentProperties             | StructType             | Row
 java.lang.Integer              | IntegerType            | Int
 Geospatial Shape               | ShapeUDT (`PointUDT`)  | Shape (`Point`)
 
@@ -54,7 +54,7 @@ Geospatial Shape               | ShapeUDT (`PointUDT`)  | Shape (`Point`)
 
 In Space                       | DataFrame Type         | DataFrame Content
 ------------------------------ | ---------------------- | -----------------
-Row                            | StructType             | Row
+Row                            | StructType             | DocumentProperties
 ???                            | IntegerType            | Int
 Geospatial Shape               | ShapeUDT (`PointUDT`)  | Shape (`Point`)
 
