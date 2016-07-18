@@ -11,7 +11,7 @@ We use Docker to run InsightEdge in the container.
 To run integration tests you have to build zip distribution first. Then run integration tests:
 
 ```bash
-mvn -pl insightedge-integration-tests -P run-integration-tests clean verify
+mvn -pl insightedge-integration-tests -P run-integration-tests-premium clean verify
 ```
 
 To only build an image and skip tests, premium or community:
