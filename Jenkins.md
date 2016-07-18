@@ -138,3 +138,7 @@ sudo crontab -l
 ```
 5 8 * * 7 /home/ec2-user/space_cleanup.sh
 ```
+
+## Jenkins In-process Script Approval
+Jenkins -> Manage Jenkins -> In-process Script Approval
+Added approval for string.equalsIgnoreCase(otherString) method
