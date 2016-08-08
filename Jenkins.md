@@ -37,12 +37,9 @@ And next environment variables:
 Name         | Description / Example
 ------------ | -------------------------------------------------------------------------------------
 SCALA_HOME   | Scala 2.10.6 install folder                      <br/>`/home/user/scala/scala-2.10.6`
-XAP_DIST     | Full path to XAP 10.2.0-ga `.zip`                <br/>`/home/user/xap/gigaspaces-xap-premium-10.2.0-ga.zip`
 SPARK_DIST   | Full path to Spark 1.6.0 `.tgz`                  <br/>`/home/user/spark/spark-1.6.0-bin-hadoop2.6.tgz`
 
-> Future XAP versions have next name: `XAP{version}_{edition}_DIST`
-
-> For example, `XAP12_COMMUNITY_DIST` and `XAP12_PREMIUM_DIST`
+> Paths to XAP distributions are hardcoded into Jenkinsfile, you will have to follow the same naming
 
 ## Install pipeline and utility plugins
 
@@ -95,6 +92,12 @@ sudo chmod 777 /download
 sudo chmod a+rwx /download
 ```
 
+
+## Approve more Groovy functions in Jenkins
+<kbd>Jenkins</kbd> <kbd>Manage Jenkins</kbd> <kbd>In-process Script Approval</kbd>
+Add approval for `string.equalsIgnoreCase(otherString)` method.
+
+
 ## Create a project for InsightEdge
 
 Now everything should be ready to build all InsightEdge projects with one configuration.
@@ -128,9 +131,9 @@ docker ps -qa | xargs docker inspect --format='{{ .State.Pid }}' | xargs -IZ fst
 
 Add more space to Device Mapper's Pool: [link](https://docs.docker.com/engine/userguide/storagedriver/device-mapper-driver/#/increase-capacity-on-a-running-device) (we seem to have `loop-lvm` configuration)
 
-> TODO: Verify when we will run out of the space, and add steps
 
-## Cron
+## Jenkins and Docker clean-up
+
 We free up the space every week with cron:
 ```bash
 sudo crontab -l
@@ -138,7 +141,3 @@ sudo crontab -l
 ```
 5 8 * * 7 /home/ec2-user/space_cleanup.sh
 ```
-
-## Jenkins In-process Script Approval
-Jenkins -> Manage Jenkins -> In-process Script Approval
-Added approval for string.equalsIgnoreCase(otherString) method
