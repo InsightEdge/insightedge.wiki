@@ -40,7 +40,7 @@ SCALA_HOME    | Scala 2.10.6 install folder                      <br/>`/shared/s
 SPARK_DIST    | Full path to Spark 1.6.0 `.tgz`                  <br/>`/shared/spark/spark-1.6.0-bin-hadoop2.6.tgz`
 XAP_DIST_HOME | Path to folder with XAP `.zip` files             <br/>`/shared/xap`
 
-> Paths to XAP distributions are hardcoded into Jenkinsfile, you will have to follow the same naming
+> Paths to XAP distributions are hardcoded into Jenkinsfile, e.g. `$env.XAP_DIST_HOME/gigaspaces-xap-premium-12.0.0-ga-b16000.zip`. This simplifies migration process to later XAP builds or releases
 
 ## Install pipeline and utility plugins
 
