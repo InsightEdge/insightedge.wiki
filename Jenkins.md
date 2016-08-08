@@ -34,10 +34,11 @@ InsightEdge projects require next tools:
 
 And next environment variables:
 
-Name         | Description / Example
------------- | -------------------------------------------------------------------------------------
-SCALA_HOME   | Scala 2.10.6 install folder                      <br/>`/home/user/scala/scala-2.10.6`
-SPARK_DIST   | Full path to Spark 1.6.0 `.tgz`                  <br/>`/home/user/spark/spark-1.6.0-bin-hadoop2.6.tgz`
+Name          | Description / Example
+------------- | -------------------------------------------------------------------------------------
+SCALA_HOME    | Scala 2.10.6 install folder                      <br/>`/shared/scala/scala-2.10.6`
+SPARK_DIST    | Full path to Spark 1.6.0 `.tgz`                  <br/>`/shared/spark/spark-1.6.0-bin-hadoop2.6.tgz`
+XAP_DIST_HOME | Path to folder with XAP `.zip` files             <br/>`/shared/xap`
 
 > Paths to XAP distributions are hardcoded into Jenkinsfile, you will have to follow the same naming
 
