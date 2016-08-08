@@ -42,11 +42,11 @@ XAP_DIST_HOME | Path to folder with XAP `.zip` files             <br/>`/shared/x
 
 > Paths to XAP distributions are hardcoded into Jenkinsfile, e.g. `$env.XAP_DIST_HOME/gigaspaces-xap-premium-12.0.0-ga-b16000.zip`.
 
-> This simplifies migration process to later XAP builds or releases
+> This simplifies migration process to later XAP builds or releases.
 
 ## Install pipeline and utility plugins
 
-Install next plugins via <kbd>Manage Jenkins</kbd> > <kbd>Manage Plugins</kbd> > <kbd>Available (tab)</kbd> > <kbd>Filter "{plugin name}"</kbd> > <kbd>Install</kbd>:
+Install plugins with <kbd>Manage Jenkins</kbd> > <kbd>Manage Plugins</kbd> > <kbd>Available (tab)</kbd> > <kbd>Filter "{plugin name}"</kbd> > <kbd>Install</kbd>:
 - Git Plugin [wiki](https://wiki.jenkins-ci.org/display/JENKINS/Git+Plugin)
 - Pipeline [wiki](https://wiki.jenkins-ci.org/display/JENKINS/Pipeline+Plugin)
 - Credentials Binding Plugin [wiki](https://wiki.jenkins-ci.org/display/JENKINS/Credentials+Plugin)
