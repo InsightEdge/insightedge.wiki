@@ -95,6 +95,7 @@ sudo chmod a+rwx /download
 
 ## Approve more Groovy functions in Jenkins
 <kbd>Jenkins</kbd> <kbd>Manage Jenkins</kbd> <kbd>In-process Script Approval</kbd>
+
 Add approval for `string.equalsIgnoreCase(otherString)` method.
 
 
