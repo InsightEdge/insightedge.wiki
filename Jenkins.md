@@ -92,13 +92,6 @@ sudo chmod 777 /download
 sudo chmod a+rwx /download
 ```
 
-
-## Approve more Groovy functions in Jenkins
-<kbd>Jenkins</kbd> <kbd>Manage Jenkins</kbd> <kbd>In-process Script Approval</kbd>
-
-Add approval for `string.equalsIgnoreCase(otherString)` method.
-
-
 ## Create a project for InsightEdge
 
 Now everything should be ready to build all InsightEdge projects with one configuration.
