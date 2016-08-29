@@ -21,10 +21,10 @@ mvn -pl insightedge-integration-tests -P run-integration-tests-community -DskipT
 mvn -pl insightedge-integration-tests -P run-integration-tests-premium   -DskipTests clean verify
 ```
 
-To run a single test, eg `com.gigaspaces.spark.zeppelin.ZeppelinNotebooksSpec`:
+To run a single test, eg `org.insightedge.spark.zeppelin.ZeppelinNotebooksSpec`:
 
 ```bash
-mvn -pl insightedge-integration-tests -P run-integration-tests-premium -DwildcardSuites=com.gigaspaces.spark.zeppelin.ZeppelinNotebooksSpec clean verify 
+mvn -pl insightedge-integration-tests -P run-integration-tests-premium -DwildcardSuites=org.insightedge.spark.zeppelin.ZeppelinNotebooksSpec clean verify 
 ```
 
 # Zeppelin Rest API
