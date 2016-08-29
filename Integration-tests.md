@@ -3,7 +3,7 @@
 We use Docker to run InsightEdge in the container. 
 
 1. Install Docker [https://docs.docker.com/engine/installation](https://docs.docker.com/engine/installation/). For Amazon Linux instances see [this doc](http://docs.aws.amazon.com/AmazonECS/latest/developerguide/docker-basics.html#install_docker).
-2. On Mac install native Docker, not boot2docker
+2. On Mac install native Docker, not boot2docker. Before running tests `export DOCKER_HOST=unix:///var/run/docker.sock`. Not sure if it's OK to make this variable global.
 3. If required, add your user to `docker` group, so you can run `docker run hello-world` without `sudo`, see details [here](https://docs.docker.com/engine/installation/linux/ubuntulinux/#create-a-docker-group)
 
 # Run tests
