@@ -27,6 +27,12 @@ To run a single test, eg `org.insightedge.spark.zeppelin.ZeppelinNotebooksSpec`:
 mvn -pl insightedge-integration-tests -P run-integration-tests-premium -DwildcardSuites=org.insightedge.spark.zeppelin.ZeppelinNotebooksSpec clean verify 
 ```
 
+To run a test tagged as LongRunningTest , eg `org.insightedge.spark.maven.MavenInstallLibsSpec` use `only-long-running-test` maven profile :
+
+```bash
+mvn -pl insightedge-integration-tests -P run-integration-tests-premium -P only-long-running-test -DwildcardSuites=org.insightedge.spark.maven.MavenInstallLibsSpec clean verify
+```
+
 # Zeppelin Rest API
 
 * [Notebook rest API](https://zeppelin.incubator.apache.org/docs/0.5.6-incubating/rest-api/rest-notebook.html)
