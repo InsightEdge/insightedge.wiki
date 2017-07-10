@@ -8,12 +8,6 @@ We use Docker to run InsightEdge in the container.
 
 # Run tests
 
-To run integration tests you have to build zip distribution first. Then run integration tests:
-
-```bash
-mvn -pl insightedge-integration-tests -P run-integration-tests-premium clean verify
-```
-
 To only build an image and skip tests, premium or community:
 
 ```bash
@@ -24,13 +18,15 @@ mvn -pl insightedge-integration-tests -P run-integration-tests-premium   -DskipT
 To run a single test, eg `org.insightedge.spark.zeppelin.ZeppelinNotebooksSpec`:
 
 ```bash
-mvn -pl insightedge-integration-tests -P run-integration-tests-premium -DwildcardSuites=org.insightedge.spark.zeppelin.ZeppelinNotebooksSpec clean verify 
+TEST_FOLDER=... # where all the insightedge components will save their logs - this folder should contains sub-folder named 'output'
+mvn -pl insightedge-integration-tests -P run-integration-tests-premium -DwildcardSuites=org.insightedge.spark.zeppelin.ZeppelinNotebooksSpec -Dtest.foler=${TEST_FOLDER} clean verify 
 ```
 
 To run a test tagged as LongRunningTest , eg `org.insightedge.spark.maven.MavenInstallLibsSpec` use `only-long-running-test` maven profile :
 
 ```bash
-mvn -pl insightedge-integration-tests -P run-integration-tests-premium -P only-long-running-test -DwildcardSuites=org.insightedge.spark.maven.MavenInstallLibsSpec clean verify
+TEST_FOLDER=... # where all the insightedge components will save their logs - this folder should contains sub-folder named 'output'
+mvn -pl insightedge-integration-tests -P run-integration-tests-premium -P only-long-running-test -DwildcardSuites=org.insightedge.spark.maven.MavenInstallLibsSpec -Dtest.foler=${TEST_FOLDER} clean verify
 ```
 
 # Zeppelin Rest API
